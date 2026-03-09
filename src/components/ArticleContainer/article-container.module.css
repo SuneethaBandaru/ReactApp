@@ -1,0 +1,6 @@
+.articleContainer {
+  display: grid;
+  grid-template: 1fr 1fr / 1fr 1fr;
+  gap: 16px;
+  padding: 16px;
+}
